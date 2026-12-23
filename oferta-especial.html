@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pago recibido | Oferta especial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,600;1,400;1,600&family=Fira+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--vinho:#7A1F33;--vinho2:#5C1726;--rose:#F6E7E3;--creme:#FCF8F3;--champ:#B88A55;--texto:#3D2830;--suave:#7E6870;--verde:#1F8A55}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Fira Sans",system-ui,sans-serif;font-weight:300;color:var(--texto);background:var(--creme);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+b,strong{font-weight:600}
+h1,h2{font-family:"Crimson Text",Georgia,serif;font-style:italic;font-weight:600;line-height:1.12;color:var(--vinho2)}
+.wrap{max-width:600px;margin:0 auto;padding:0 20px}
+.ok{background:var(--verde);color:#fff;text-align:center;padding:12px 16px;font-size:14.5px;line-height:1.4}
+.ok b{display:block;font-size:16px}
+.topo{background:linear-gradient(180deg,var(--rose),var(--creme));text-align:center;padding:24px 0 22px}
+.tag{display:inline-block;background:var(--vinho);color:#fff;font-weight:600;font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;padding:6px 13px;border-radius:999px;margin-bottom:14px}
+h1{font-size:30px;margin-bottom:12px}
+h1 em{font-weight:400;color:var(--vinho)}
+.lead{font-size:16.5px;max-width:520px;margin:0 auto 16px}
+.preco{margin:6px 0 12px}
+.preco .de{font-size:15px;color:var(--suave)}
+.preco strong{display:block;font-family:"Crimson Text",serif;font-style:italic;font-size:52px;color:var(--vinho2);line-height:1}
+.preco .pg{font-size:13.5px;color:var(--suave)}
+.botoes{margin:4px 0 8px}
+@keyframes pulsar{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+cakto-upsell-accept::part(button){background-color:#1F8A55;color:#fff;width:100%;border-radius:999px;font-weight:600;font-size:17px;padding:17px 14px;animation:pulsar 2.2s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){cakto-upsell-accept::part(button){animation:none}}
+cakto-upsell-reject::part(button){background:transparent;color:#7E6870}
+.pix{background:#fff;border:1px dashed var(--champ);border-radius:12px;padding:10px 14px;font-size:14px;color:var(--texto);margin:8px auto 0;max-width:480px}
+.sec{padding:26px 0 6px}
+.sec h2{font-size:27px;text-align:center;margin-bottom:14px}
+.ponte{background:#fff;border-radius:18px;padding:22px 20px;box-shadow:0 20px 44px -34px rgba(92,23,38,.55)}
+.ponte p+p{margin-top:10px}
+.cards{display:grid;gap:12px;margin-top:6px}
+.card{background:#fff;border-radius:14px;padding:14px 16px;border-left:4px solid var(--vinho)}
+.card b{color:var(--vinho2)}
+.prova{display:flex;gap:14px;align-items:center;margin-top:14px}
+.prova img{width:42%;border-radius:8px;box-shadow:0 16px 30px -18px rgba(0,0,0,.5)}
+.prova p{font-size:15px;color:var(--suave)}
+.bonus{background:var(--rose);border-radius:16px;padding:16px 18px;margin-top:14px;font-size:15.5px}
+.bonus span{display:block;font-weight:600;font-size:12px;letter-spacing:1.6px;color:var(--vinho);margin-bottom:4px}
+.depo{display:grid;gap:10px;margin-top:6px}
+.depo img{width:100%;border-radius:12px;box-shadow:0 12px 24px -18px rgba(0,0,0,.45)}
+.final{background:#fff;border-radius:20px;padding:24px 20px;margin:26px 0 14px;text-align:center;border-top:4px solid var(--vinho);box-shadow:0 24px 50px -36px rgba(92,23,38,.6)}
+.passos{text-align:left;font-size:15px;margin:12px auto 4px;max-width:420px;counter-reset:p;list-style:none}
+.passos li{counter-increment:p;position:relative;padding-left:30px;margin:7px 0}
+.passos li:before{content:counter(p);position:absolute;left:0;top:1px;width:21px;height:21px;border-radius:50%;background:var(--vinho);color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.nota{font-size:13.5px;color:var(--suave);text-align:center;margin:10px 0 0}
+.garantia{display:flex;gap:14px;align-items:center;background:#fff;border-radius:14px;padding:14px 16px;margin:12px 0 34px;font-size:14.5px;color:var(--suave)}
+.selo{flex:0 0 54px;height:54px;border-radius:50%;border:1.5px solid var(--champ);display:flex;align-items:center;justify-content:center;font-family:"Crimson Text",serif;font-style:italic;color:#A4805A;font-size:12.5px;text-align:center;line-height:1.05}
+footer{background:var(--vinho2);color:#E8CFCF;font-size:13px;padding:20px 0;text-align:center}
+@media(min-width:700px){h1{font-size:38px}.depo{grid-template-columns:1fr 1fr}}
+</style>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zv426q6f24");
+clarity("set","pagina","upsell-mx");
+</script>
+</head>
+<body>
+
+<div class="ok"><b>✓ ¡Tu compra está registrada!</b>Tu diario y los 2 bonos llegan a tu correo y WhatsApp en cuanto se confirme tu pago.</div>
+
+<section class="topo">
+  <div class="wrap">
+    <span class="tag">Solo para quien acaba de comprar</span>
+    <h1>La suegra, la familia, las amigas, el celular… <em>¿hay demasiada gente dentro de tu matrimonio?</em></h1>
+    <p class="lead">En los 21 días vas a orar por tu matrimonio. Esta guía te muestra qué hacer cuando otras personas se meten en la relación: qué hablar con él, cómo poner límites con amor y qué decirle a quien se está metiendo de más.</p>
+    <img src="blindando-capa.jpg" alt="Portada de la guía Blindando mi Matrimonio" width="560" height="796" style="display:block;width:170px;height:auto;margin:4px auto 14px;border-radius:6px;box-shadow:0 22px 40px -22px rgba(92,23,38,.6)">
+    <div class="preco"><span class="de">agrégala ahora por solo</span><strong>$129</strong><span class="pg">pesos mexicanos · pago único</span></div>
+    <div class="botoes">
+      <cakto-upsell-buttons>
+        <cakto-upsell-accept bg-color="#1F8A55" text-color="#ffffff" upsell-accept-url="GRACIAS_URL" offer-id="OFFER_ID" offer-type="upsell" upsell-reject-url="GRACIAS_URL">SÍ, QUIERO PROTEGER MI MATRIMONIO</cakto-upsell-accept>
+        <cakto-upsell-reject upsell-reject-url="GRACIAS_URL">No, gracias</cakto-upsell-reject>
+      </cakto-upsell-buttons>
+    </div>
+    <p class="pix">Es solo un pago más de <b>$129</b>, en OXXO o SPEI. La guía llega al mismo correo y WhatsApp que tu diario.</p>
+  </div>
+</section>
+
+<main class="wrap">
+  <section class="sec">
+    <h2>Cuando los de fuera entran, la pareja se divide</h2>
+    <div class="ponte">
+      <p>Una opinión de la suegra, una plática que terminó en el grupo de la familia, una amiga que solo habla mal de él, un mensaje que él esconde. Poco a poco, dejan de ser un equipo y empiezan a verse en lados opuestos.</p>
+      <p><b>Blindando mi Matrimonio</b> les ayuda a los dos a estar otra vez del mismo lado, con base en la Palabra y sin convertir a nadie en enemigo.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Lo que recibes</h2>
+    <div class="cards">
+      <div class="card"><b>10 situaciones reales:</b> la suegra que manda en la casa, tu familia que se mete, dinero para parientes, amigas, la ex, redes sociales, una compañera de trabajo, los amigos de él, consejos de todo el mundo y la sospecha de otra.</div>
+      <div class="card"><b>Para cada una:</b> qué está pasando, qué hablar con él sin acusar, el límite correcto y la frase lista para decirle a la persona.</div>
+      <div class="card"><b>Los acuerdos de la pareja:</b> un pacto listo para leer juntos, y <b>7 oraciones de protección</b> por el matrimonio.</div>
+    </div>
+    <div class="prova">
+      <img src="blindando-pagina.jpg" alt="Página de la guía: la suegra que manda en la casa" width="641" height="910" loading="lazy">
+      <p>Una página de la guía. Son 26 páginas, para leer en el celular o imprimir.</p>
+    </div>
+  </section>
+
+  <div class="final">
+    <h2 style="font-size:25px">Agrégala ahora por <span style="color:var(--vinho)">$129</span></h2>
+    <ol class="passos">
+      <li>Toca el botón verde de abajo.</li>
+      <li>Paga los $129 en OXXO o SPEI, igual que hiciste con tu diario.</li>
+      <li>La guía llega al mismo correo y WhatsApp de tu diario.</li>
+    </ol>
+    <div class="botoes">
+      <cakto-upsell-buttons>
+        <cakto-upsell-accept bg-color="#1F8A55" text-color="#ffffff" upsell-accept-url="GRACIAS_URL" offer-id="OFFER_ID" offer-type="upsell" upsell-reject-url="GRACIAS_URL">SÍ, QUIERO PROTEGER MI MATRIMONIO</cakto-upsell-accept>
+        <cakto-upsell-reject upsell-reject-url="GRACIAS_URL">No, gracias</cakto-upsell-reject>
+      </cakto-upsell-buttons>
+    </div>
+    <p class="nota">Este precio solo aparece en esta página, justo después de tu compra.</p>
+  </div>
+
+  <div class="garantia"><div class="selo">7 días de garantía</div><p>Si no es para ti, pide el reembolso dentro de los 7 días. Tu diario sigue siendo tuyo.</p></div>
+</main>
+
+<footer><div class="wrap">Proteger el matrimonio no es controlar a nadie. Si vives violencia, llama a la Red Nacional de Refugios, 800 822 44 60. Emergencias: 911.</div></footer>
+
+<script type="text/javascript" src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script>
+</body>
+</html>
